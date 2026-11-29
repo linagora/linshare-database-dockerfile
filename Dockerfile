@@ -4,7 +4,7 @@ MAINTAINER LinShare releases  <linshare@linagora.com>
 
 EXPOSE 5432
 
-ARG VERSION="6.5.4"
+ARG VERSION="6.5.5"
 ARG CHANNEL="releases"
 arg EXT="com"
 
